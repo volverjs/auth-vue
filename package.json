@@ -80,6 +80,11 @@
     "engines": {
         "node": ">=22"
     },
+    "publishConfig": {
+        "engines": {
+            "node": ">=20"
+        }
+    },
     "scripts": {
         "lint": "eslint .",
         "lint:fix": "eslint . --fix",
