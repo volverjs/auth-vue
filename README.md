@@ -22,6 +22,9 @@ maintained with ❤️ by
 
 ## Install
 
+The npm package supports Node.js 20 or newer. For CommonJS `require()`, use Node.js 20.19 or newer on the 20.x line, or Node.js 22.12 or newer.
+For development, use Node.js 26 LTS (`nvm use`) and pnpm 12.
+
 ```bash
 # pnpm
 pnpm add @volverjs/auth-vue
@@ -228,7 +231,7 @@ import {
 ### Other changes
 
 - **`oauth4webapi` is now 3.x.** If you import it directly alongside this package, review its [v3 changelog](https://github.com/panva/oauth4webapi/releases).
-- **Node.js >= 20** is required.
+- **Node.js 20 or newer** is required. See [Install](#install) for CommonJS support.
 - **CSRF/OIDC hardening (no action required).** A `state` is now always sent and validated, and a `nonce` is sent and validated whenever the `openid` scope is requested. Make sure your authorization server accepts these standard parameters. The client now stores two additional keys (`state`, `nonce`) in the configured storage, scoped under the same base key.
 - **`initialize()` precedence.** When a `code` is present in the URL, the authorization code flow is now completed before any token refresh.
 
