@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.4] - 2026-12-16
+
+### Changed
+
+- The OAuth client now uses `oauth4webapi` 3.8.9 or later in the 3.x line. The published package still supports Node.js 20 and the existing Vue peer range.
+
 ## [1.0.3] - 2026-11-16
 
 ### Fixed
