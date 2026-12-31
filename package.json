@@ -103,7 +103,7 @@
         "oauth4webapi": "^3.8.9"
     },
     "devDependencies": {
-        "@antfu/eslint-config": "^10.0.0",
+        "@antfu/eslint-config": "^11.0.0",
         "@arethetypeswrong/cli": "^0.18.6",
         "@nabla/vite-plugin-eslint": "^3.0.1",
         "eslint": "^10.17.0",
